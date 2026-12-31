@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BTC Peek for Mac</title><meta name="description" content="A tiny floating Mac panel with the live BTC perpetual price, funding, open interest and long/short ratios.">
+<style>
+:root{color-scheme:light dark;--fg:#1d1d1f;--muted:#6e6e73;--bg:#fff;--card:#f5f5f7;--accent:#c98a17}
+@media (prefers-color-scheme:dark){:root{--fg:#f5f5f7;--muted:#a1a1a6;--bg:#0b1626;--card:#13233a}}
+body{margin:0;font:17px/1.55 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;color:var(--fg);background:var(--bg)}
+main{max-width:820px;margin:0 auto;padding:40px 24px 64px}
+header{display:flex;align-items:center;gap:16px;margin-bottom:24px}header img{width:72px;height:72px}
+h1{font-size:34px;margin:0}h2{margin-top:36px;font-size:22px}a{color:var(--accent)}
+.muted{color:var(--muted)}.card{background:var(--card);border-radius:14px;padding:18px 22px;margin:18px 0}
+img.shot{width:100%;border-radius:12px;margin:12px 0}code{font-size:15px}
+nav a{margin-right:18px}footer{margin-top:48px;font-size:14px;color:var(--muted)}
+</style></head><body><main>
+<header><img src="img/icon.png" alt="App icon"><div><h1>BTC Peek</h1><div class="muted">for macOS</div></div></header>
+<nav><a href="index.html">Home</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+<p>A tiny always-on-top panel with the live BTC perpetual-futures price, 24h change and a 24-hour sparkline. It floats on every Space and over full-screen apps. The app has a Dock icon, an App Menu, and a Menu Bar Extra that shows the live price. You can turn on Launch at Login from the App Menu, the Menu Bar Extra, or the panel's context menu.</p>
+<img class="shot" src="img/compact.png" alt="Compact panel showing price, 24h change and sparkline">
+<p>Click the panel for mark and index price, funding with a countdown, open interest, long/short ratios, 24h range, momentum and the perp-spot basis.</p>
+<img class="shot" src="img/expanded.png" alt="Expanded panel with market details">
+<h2>Menus and shortcuts</h2>
+<p>The App Menu includes About, Refresh Now (⌘R), Launch at Login, Hide, and Quit (⌘Q). The View menu shortcuts are:</p>
+<ul>
+<li><strong>⌘D</strong> — Show or hide details</li>
+<li><strong>⌘E</strong> — Show or hide Market read (when details are open)</li>
+<li><strong>⌘0</strong> — Show the price panel</li>
+</ul>
+<p>The Menu Bar Extra shows the live BTC price. Click it for Refresh Now, Show/Hide Details, Show Price Panel, Launch at Login and Quit. You can also right-click (or Control-click) the panel for the same actions.</p>
+<h2>Market read</h2>
+<p>Open the details panel, then choose View &gt; Show Market Read or press ⌘E (you can also click the Market read row). Market read is a short, rules-based summary of the data already on the panel: a trend lean, a few key points, and price levels to watch. It runs entirely on your Mac: no AI, and no extra network calls. It is descriptive context only, and is not financial advice.</p>
+<div class="card"><strong>Private by design.</strong> No account, no analytics, no tracking, no ads. The app only downloads public market data. <a href="privacy.html">Privacy policy</a></div>
+<p>Requires macOS 13 Ventura or later. Questions? See <a href="support.html">Support</a>.</p>
+<footer>© 2026 Ofer Lazmi. BTC Peek displays public market data for information only; it is not trading software or investment advice.</footer>
+</main></body></html>
